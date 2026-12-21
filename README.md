@@ -38,7 +38,13 @@ keys before creating a deployment. The operator pins the release source and
 artifact digests. The integration fixture uses temporary keys. Independent
 validator enrollment remains a production gate.
 
+The [CNCF submission readiness record](docs/CNCF_READINESS.md) distinguishes
+application eligibility from the production acceptance gates.
+
 ## Verification
+
+The [20 December validation record](docs/VERIFICATION_20261220.md) records the
+current source review, bounded stress checks and remaining production gates.
 
 The [deployment quorum verification record](docs/evidence/quorum-8fe6b13/README.md)
 links the tested revision to the real cluster logs and bundle digests.
