@@ -1,0 +1,22 @@
+08df08391d95c6192797578eec56ebb76a2239b8
+go version go1.26.8 linux/amd64
+ok  	github.com/EdwinJdevops/trust-boundary/artifact	1.036s
+ok  	github.com/EdwinJdevops/trust-boundary/cmd/tbattest	1.095s
+ok  	github.com/EdwinJdevops/trust-boundary/cmd/tbverify	1.053s
+?   	github.com/EdwinJdevops/trust-boundary/cmd/tbworkload	[no test files]
+ok  	github.com/EdwinJdevops/trust-boundary/deploycheck	1.091s
+ok  	github.com/EdwinJdevops/trust-boundary/evidence	1.094s
+ok  	github.com/EdwinJdevops/trust-boundary/gate	1.577s
+?   	github.com/EdwinJdevops/trust-boundary/internal/evidencefiles	[no test files]
+ok  	github.com/EdwinJdevops/trust-boundary/kubeexecutor	1.996s
+ok  	github.com/EdwinJdevops/trust-boundary/kubepreflight	1.313s
+ok  	github.com/EdwinJdevops/trust-boundary/release	1.043s
+# github.com/EdwinJdevops/trust-boundary/kubeexecutor.test
+/usr/lib/go-1.26/pkg/tool/linux_amd64/link: mapping output file failed: no space left on device
+FAIL	github.com/EdwinJdevops/trust-boundary/kubeexecutor [build failed]
+# github.com/EdwinJdevops/trust-boundary/evidence.test
+/usr/lib/go-1.26/pkg/tool/linux_amd64/link: mapping output file failed: no space left on device
+FAIL	github.com/EdwinJdevops/trust-boundary/evidence [build failed]
+github.com/EdwinJdevops/trust-boundary/gate.test: write /tmp/go-build3049844221/b220/importcfg.link: no space left on device
+FAIL	github.com/EdwinJdevops/trust-boundary/gate [build failed]
+FAIL

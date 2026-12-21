@@ -1,0 +1,7 @@
+go version go1.26.8 linux/amd64
+=== RUN   TestJournalDiskFullNeverCreatesOrReplays
+    storage_linux_test.go:103: uncertain creation; reconcile read-only: Kubernetes HTTP 200
+--- FAIL: TestJournalDiskFullNeverCreatesOrReplays (0.06s)
+FAIL
+FAIL	github.com/EdwinJdevops/trust-boundary/kubeexecutor	0.082s
+FAIL
