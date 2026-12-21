@@ -47,3 +47,6 @@ jobs:
           bash -n scripts/integration.sh
           bash -n scripts/verify-commit.sh
           bash -n scripts/build-reference-workload.sh
+          bash -n scripts/storage-fault.sh
+      - name: Exhaust dedicated journal filesystem and verify fail-closed recovery
+        run: sudo env "PATH=$PATH" bash scripts/storage-fault.sh

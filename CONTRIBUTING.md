@@ -22,3 +22,8 @@ when reporting test results. CI passing is not an external security audit.
 For a complete commit-bound run and independently inspectable evidence, use
 `scripts/verify-commit.sh` as described in [portable validation](docs/PORTABLE_VALIDATION.md).
 Never turn local unsigned results into a claim of independent review.
+
+On a disposable Linux host, run `sudo env "PATH=$PATH" bash scripts/storage-fault.sh`.
+It fills only its dedicated 64 KiB tmpfs and checks failed journal writes, restart,
+replay denial and fresh-authorized recovery of service. See the [storage-fault
+receipt](docs/VERIFICATION_STORAGE.md) for executed evidence and limits.

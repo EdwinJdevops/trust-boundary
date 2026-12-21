@@ -1,0 +1,8 @@
+go version go1.26.8 linux/amd64
+=== RUN   TestJournalDiskFullNeverCreatesOrReplays
+    storage_linux_test.go:79: actual ENOSPC preserved an empty consumed journal; no API request
+    storage_linux_test.go:96: after capacity restoration and executor restart, replay and damaged recovery denied before API
+--- PASS: TestJournalDiskFullNeverCreatesOrReplays (0.04s)
+PASS
+ok  	github.com/EdwinJdevops/trust-boundary/kubeexecutor	1.064s
+PASS: actual ENOSPC blocks API, preserves nonce and denies replay after capacity restoration
